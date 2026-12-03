@@ -1,6 +1,6 @@
 # Trapezoidal Rule for numerical integration
 def f(x):
-    return x**2  # Example function: f(x) = x^2
+    return (1+x**2)**(-1) # Example function: f(x) = 1/(1+x^2)
 
 def trapezoidal_rule(f, a, b, n):
     h = (b - a) / n
@@ -15,5 +15,5 @@ b = float(input("Enter the upper limit b: "))
 n = int(input("Enter the number of subintervals n: "))
 
 # Compute and display result
-result = trapezoidal_rule(a, b, n)
+result = trapezoidal_rule(f, a, b, n)
 print(f"\nApproximate value of the integral = {result:.6f}")
